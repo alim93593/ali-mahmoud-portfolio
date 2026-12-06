@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alim93593.github.io/ali-mahmoud-portfolio/sitemap.xml
